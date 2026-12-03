@@ -10,10 +10,11 @@ import java.util.Scanner;
 public class Ejercicio3 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
+         /*
         double[] temperaturas =[11] ;
         int[] dias = {1,2,3,4};
         String[] localidades = {"Valencia", "Madrid" , "Barcelona"};
-        
+       
         System.out.println("Introduzca las temperaturas del dia 1 en Valencia: ");
         temperaturas[0] = sc.nextDouble();
         System.out.println("Introduzca las temperaturas del dia 2 en Valencia: ");
@@ -45,6 +46,6 @@ public class Ejercicio3 {
                 for(int k=0; k<temperaturas.length;k++)
                 System.out.println(localidades[j]+dias[i]+temperaturas[k]);
             }
-        }
+        }*/
     }
 }
