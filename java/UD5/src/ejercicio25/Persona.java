@@ -20,15 +20,20 @@ public class Persona {
     public String getNombre(){
         return nombre;
     }
-    public void setNombre(){
+    public void setNombre(String nombre){
         this.nombre = nombre;
     }
     public int getEdad(){
         return edad;
     }
-    public void setEdad(){
+    public void setEdad(int edad){
         if(edad>=0){
             this.edad = edad;   
         }
     }
+     public void mostrarInformacion() {
+        System.out.println("Nombre: " + nombre);
+        System.out.println("Edad: " + edad);
+    }
+
 }
