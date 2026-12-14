@@ -6,13 +6,13 @@
    La clase se llama Producto.
 
 2. **¿Cuántos atributos tiene?**
-   Tiene **3** atributos: nombre, precio y stock.
+   Tiene 3 atributos: nombre, precio y stock.
 
 3. **¿Qué visibilidad tienen los atributos?**
    Tienen visibilidad privada (private), indicada por el signo - delante de cada atributo.
 
 4. **¿Cuántos métodos aparecen?**
-   Aparecen 4 métodos : getNombre(), getPrecio(), vender(cantidad: int) y reponer(cantidad: int)`. 
+   Aparecen 4 métodos : getNombre(), getPrecio(), vender(cantidad: int) y reponer(cantidad: int)` 5 contando el constructor. 
 
 5. **¿Cuál es el constructor?**
    El constructor es + Producto(nombre: String, precio: double, stock: int). Se identifica por ser público (+), llamarse igual que la clase (Producto) y no tener return.
